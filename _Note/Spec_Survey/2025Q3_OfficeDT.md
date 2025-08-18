@@ -1,0 +1,15 @@
+# ASUS
+- ExpertCenter Pro ET500I W8
+    - Intel Core Ultra Processors (Series 2)
+    - 19.0(W) x 42.3(D) x 43.5(H) cm
+    - Spec: https://www.asus.com/tw/displays-desktops/workstations/essential/expertcenter-pro-et500i-w8/techspec/
+- ExpertCenter D7 Tower (D700TER)
+    - Intel 14th Core Processors
+    - 17.6(W) x 36.5(D) x 38.0(H) cm
+    - Spec: https://www.asus.com/tw/displays-desktops/tower-pcs/expertcenter/expertcenter-d7-tower-d700ter/techspec/
+- ExpertCenter D900 Mini Tower (D900MF)
+- ExpertCenter D700 Mini Tower (D700MF)
+    - Intel Core Ultra Processors (Series 2)
+    - 15.5(W) x 29.6(D) x 34.7(H) cm
+    - Spec: https://www.asus.com/tw/displays-desktops/tower-pcs/expertcenter/asus-expertcenter-d900-mini-tower-d900mf/techspec/
+    - Spec: https://www.asus.com/tw/displays-desktops/tower-pcs/expertcenter/asus-expertcenter-d700-mini-tower-d700mf/techspec/
